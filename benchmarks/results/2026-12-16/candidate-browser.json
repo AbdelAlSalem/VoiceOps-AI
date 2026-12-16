@@ -1,0 +1,915 @@
+{
+  "server": "http://127.0.0.1:8004",
+  "channel": "bundled",
+  "fixtures": "browser-fixtures.json",
+  "voices": {
+    "en": "en_US-joe-medium",
+    "ar": "ar_JO-clartts-medium"
+  },
+  "measurement": "First non-silent Web Audio analyser sample observed in the browser, timed from PTT submit or synthetic hands-free fixture end",
+  "turns": 12,
+  "errors": 3,
+  "summary": {
+    "first_browser_render_ms": {
+      "n": 9,
+      "p50": 8953.5,
+      "p95": 14155.1
+    },
+    "first_browser_payload_ms": {
+      "n": 9,
+      "p50": 8926.1,
+      "p95": 13971.7
+    },
+    "browser_render_startup_ms": {
+      "n": 9,
+      "p50": 260.2,
+      "p95": 291.8
+    },
+    "endpoint_observed_ms": {
+      "n": 9,
+      "p50": 24.6,
+      "p95": 506.9
+    }
+  },
+  "all_timings": {
+    "first_browser_render_ms": {
+      "n": 12,
+      "p50": 10283.4,
+      "p95": 14113.9
+    },
+    "first_browser_payload_ms": {
+      "n": 12,
+      "p50": 9996.5,
+      "p95": 13963.5
+    },
+    "browser_render_startup_ms": {
+      "n": 12,
+      "p50": 149.4,
+      "p95": 290.6
+    },
+    "endpoint_observed_ms": {
+      "n": 12,
+      "p50": 24.4,
+      "p95": 591.2
+    }
+  },
+  "groups": {
+    "en/rag/ptt": {
+      "turns": 2,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 2,
+        "p50": 7319.5,
+        "p95": 7326.9
+      }
+    },
+    "ar/rag/ptt": {
+      "turns": 2,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 2,
+        "p50": 10055.5,
+        "p95": 12073.4
+      }
+    },
+    "en/tools/ptt": {
+      "turns": 2,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 2,
+        "p50": 12877.5,
+        "p95": 15141.8
+      }
+    },
+    "ar/tools/ptt": {
+      "turns": 2,
+      "errors": 2,
+      "first_browser_render_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    },
+    "en/rag/handsfree": {
+      "turns": 1,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 1,
+        "p50": 7783.2,
+        "p95": 7783.2
+      }
+    },
+    "ar/rag/handsfree": {
+      "turns": 1,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 1,
+        "p50": 8953.5,
+        "p95": 8953.5
+      }
+    },
+    "en/tools/handsfree": {
+      "turns": 1,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 1,
+        "p50": 10205.1,
+        "p95": 10205.1
+      }
+    },
+    "ar/tools/handsfree": {
+      "turns": 1,
+      "errors": 1,
+      "first_browser_render_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    }
+  },
+  "results": [
+    {
+      "index": 0,
+      "session_turn": 1,
+      "phase": "primer",
+      "id": "en-rag",
+      "mode": "ptt",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 12209.3,
+      "first_browser_payload_ms": 11946.3,
+      "browser_render_startup_ms": 263,
+      "first_browser_schedule_ms": 11972,
+      "endpoint_observed_ms": 12.5,
+      "metrics": {
+        "capture_audio_ms": 2460,
+        "handsfree": 0,
+        "first_connection_turn": 1,
+        "capture_server_span_ms": 2520.6,
+        "stt_ms": 6715.1,
+        "pcm_prepare_ms": 0.6,
+        "stt_model_load_ms": 2139.4,
+        "stt_decode_ms": 4575,
+        "stt_queue_ms": 0.7,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 4.62,
+        "embedding_inference_ms": 60.85,
+        "rag_vector_search_ms": 26.28,
+        "rag_ms": 840.89,
+        "llm_model_load_ms": 3.48,
+        "llm_prompt_eval_ms": 130.99,
+        "llm_ms": 2387.87,
+        "llm_first_token_ms": 263.7,
+        "llm_tokens_per_second": 8.48,
+        "tts_ms": 1947.2,
+        "first_audio_ms": 11928.9,
+        "tts_first_chunk_ms": 1947.3,
+        "audio_send_ms": 13.6,
+        "turn_ms": 11942.8,
+        "end_to_end_ms": 11928.9,
+        "llm_ttft_ms": 263.7
+      }
+    },
+    {
+      "index": 1,
+      "session_turn": 2,
+      "phase": "primer",
+      "id": "ar-rag",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبدو تكريفة استشعارة الأسنان؟",
+      "answer": "تبلغ تكلفة استشارة الأسنان الأولى في عيادة الأرز 150 ريالاً سعودياً [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 22394.5,
+      "first_browser_payload_ms": 22358.1,
+      "browser_render_startup_ms": 36.4,
+      "first_browser_schedule_ms": 22391.4,
+      "endpoint_observed_ms": 12,
+      "metrics": {
+        "capture_audio_ms": 2640,
+        "handsfree": 0,
+        "first_connection_turn": 0,
+        "capture_server_span_ms": 2635,
+        "stt_ms": 4449,
+        "pcm_prepare_ms": 0.3,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4448.7,
+        "stt_queue_ms": 0.4,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 3.12,
+        "embedding_inference_ms": 81.6,
+        "rag_vector_search_ms": 3.04,
+        "rag_ms": 105.1,
+        "llm_model_load_ms": 34.05,
+        "llm_prompt_eval_ms": 10631.33,
+        "llm_ms": 16633.35,
+        "llm_first_token_ms": 10847.35,
+        "llm_tokens_per_second": 5.36,
+        "tts_ms": 1113.7,
+        "first_audio_ms": 22338.2,
+        "tts_first_chunk_ms": 1113.8,
+        "audio_send_ms": 15.22,
+        "turn_ms": 22353.9,
+        "end_to_end_ms": 22338.2,
+        "llm_ttft_ms": 10847.35
+      }
+    },
+    {
+      "index": 2,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-rag",
+      "mode": "ptt",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 7327.7,
+      "first_browser_payload_ms": 7067.6,
+      "browser_render_startup_ms": 260.1,
+      "first_browser_schedule_ms": 7097.4,
+      "endpoint_observed_ms": 12.4,
+      "metrics": {
+        "capture_audio_ms": 2460,
+        "handsfree": 0,
+        "first_connection_turn": 1,
+        "capture_server_span_ms": 2512.1,
+        "stt_ms": 4236.7,
+        "pcm_prepare_ms": 0.5,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4236.2,
+        "stt_queue_ms": 0.6,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 3.66,
+        "embedding_inference_ms": 60.27,
+        "rag_vector_search_ms": 2.3,
+        "rag_ms": 80.84,
+        "llm_model_load_ms": 4.25,
+        "llm_prompt_eval_ms": 143.89,
+        "llm_ms": 2427.9,
+        "llm_first_token_ms": 272.84,
+        "llm_tokens_per_second": 8.36,
+        "tts_ms": 268.5,
+        "first_audio_ms": 7050.9,
+        "tts_first_chunk_ms": 268.6,
+        "audio_send_ms": 13.03,
+        "turn_ms": 7064.2,
+        "end_to_end_ms": 7050.9,
+        "llm_ttft_ms": 272.84
+      }
+    },
+    {
+      "index": 3,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-rag",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبلغ تكريفة استشارة الأسنان؟",
+      "answer": "تبلغ تكلفة استشارة الأسنان 150 ريالاً سعودياً [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 12297.6,
+      "first_browser_payload_ms": 12269.9,
+      "browser_render_startup_ms": 27.7,
+      "first_browser_schedule_ms": 12291.5,
+      "endpoint_observed_ms": 15.8,
+      "metrics": {
+        "capture_audio_ms": 2640,
+        "handsfree": 0,
+        "first_connection_turn": 0,
+        "capture_server_span_ms": 2630.7,
+        "stt_ms": 4366.4,
+        "pcm_prepare_ms": 0.3,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4366,
+        "stt_queue_ms": 0.4,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 3.12,
+        "embedding_inference_ms": 67.03,
+        "rag_vector_search_ms": 2.12,
+        "rag_ms": 87.39,
+        "llm_model_load_ms": 10,
+        "llm_prompt_eval_ms": 4509.39,
+        "llm_ms": 7507.51,
+        "llm_first_token_ms": 4564.79,
+        "llm_tokens_per_second": 8.17,
+        "tts_ms": 256.9,
+        "first_audio_ms": 12255.1,
+        "tts_first_chunk_ms": 257,
+        "audio_send_ms": 11.31,
+        "turn_ms": 12266.9,
+        "end_to_end_ms": 12255.1,
+        "llm_ttft_ms": 4564.79
+      }
+    },
+    {
+      "index": 4,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-slots",
+      "mode": "ptt",
+      "language": "en",
+      "group": "tools",
+      "passed": true,
+      "errors": [],
+      "transcript": "Check available dental appointments in the afternoon.",
+      "answer": "The available times are December 16 at 15:30 or December 16 at 16:30, Riyadh time.",
+      "sources": [],
+      "tools": [
+        {
+          "name": "get_available_appointments",
+          "code": "availability",
+          "slots": [
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            }
+          ]
+        }
+      ],
+      "first_browser_render_ms": 15393.4,
+      "first_browser_payload_ms": 15106.2,
+      "browser_render_startup_ms": 287.2,
+      "first_browser_schedule_ms": 15138.3,
+      "endpoint_observed_ms": 24.1,
+      "metrics": {
+        "capture_audio_ms": 3120,
+        "handsfree": 0,
+        "first_connection_turn": 1,
+        "capture_server_span_ms": 3162.3,
+        "stt_ms": 4336.7,
+        "pcm_prepare_ms": 0.6,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4336,
+        "stt_queue_ms": 0.4,
+        "llm_model_load_ms": 5.12,
+        "llm_prompt_eval_ms": 6594.99,
+        "llm_tool_ms": 9.17,
+        "llm_ms": 10335.26,
+        "llm_tokens_per_second": 8.17,
+        "tts_ms": 372.6,
+        "first_audio_ms": 15084.2,
+        "tts_first_chunk_ms": 372.7,
+        "audio_send_ms": 17.26,
+        "turn_ms": 15101.8,
+        "end_to_end_ms": 15084.2
+      }
+    },
+    {
+      "index": 5,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-slots",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "tools",
+      "passed": false,
+      "errors": [
+        "Missing successful availability lookup"
+      ],
+      "transcript": "وريد موائد الأسنان المتاحة في فترة بعد باهر",
+      "answer": "لم أتمكن من التحقق من موعد متاح. يرجى ذكر القسم والوقت المفضل.",
+      "sources": [],
+      "tools": [],
+      "first_browser_render_ms": 10898.8,
+      "first_browser_payload_ms": 10862.8,
+      "browser_render_startup_ms": 36,
+      "first_browser_schedule_ms": 10881.6,
+      "endpoint_observed_ms": 16.7,
+      "metrics": {
+        "capture_audio_ms": 3380,
+        "handsfree": 0,
+        "first_connection_turn": 0,
+        "capture_server_span_ms": 3382,
+        "stt_ms": 4479.7,
+        "pcm_prepare_ms": 0.4,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4479.2,
+        "stt_queue_ms": 0.4,
+        "llm_model_load_ms": 3.65,
+        "llm_prompt_eval_ms": 1777.02,
+        "llm_ms": 6111.65,
+        "llm_first_token_ms": 1794.22,
+        "llm_tokens_per_second": 7.42,
+        "tts_ms": 389.8,
+        "first_audio_ms": 10851,
+        "tts_first_chunk_ms": 226.7,
+        "audio_send_ms": 14.64,
+        "turn_ms": 11029.1,
+        "end_to_end_ms": 10851,
+        "llm_ttft_ms": 1794.22
+      }
+    },
+    {
+      "index": 6,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-rag",
+      "mode": "handsfree",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 7783.2,
+      "first_browser_payload_ms": 7514.8,
+      "browser_render_startup_ms": 268.4,
+      "first_browser_schedule_ms": 7544.9,
+      "endpoint_observed_ms": 380.7,
+      "metrics": {
+        "capture_audio_ms": 2740,
+        "handsfree": 1,
+        "first_connection_turn": 1,
+        "capture_server_span_ms": 2339.9,
+        "endpoint_silence_ms": 660,
+        "stt_ms": 4321.3,
+        "pcm_prepare_ms": 0.5,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4320.8,
+        "stt_queue_ms": 0.3,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 3.84,
+        "embedding_inference_ms": 60.93,
+        "rag_vector_search_ms": 1.79,
+        "rag_ms": 83.64,
+        "llm_model_load_ms": 4.24,
+        "llm_prompt_eval_ms": 140.12,
+        "llm_ms": 2396.03,
+        "llm_first_token_ms": 197.32,
+        "llm_tokens_per_second": 8.19,
+        "tts_ms": 283,
+        "first_audio_ms": 7117,
+        "tts_first_chunk_ms": 283.5,
+        "audio_send_ms": 14.04,
+        "turn_ms": 7131.6,
+        "end_to_end_ms": 7117,
+        "llm_ttft_ms": 197.32
+      }
+    },
+    {
+      "index": 7,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-rag",
+      "mode": "handsfree",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبلغ تكريفة استشارة الأسنان؟",
+      "answer": "تبلغ تكلفة استشارة الأسنان 150 ريالاً سعودياً [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 8953.5,
+      "first_browser_payload_ms": 8926.1,
+      "browser_render_startup_ms": 27.4,
+      "first_browser_schedule_ms": 8949.6,
+      "endpoint_observed_ms": 591.1,
+      "metrics": {
+        "capture_audio_ms": 3160,
+        "handsfree": 1,
+        "first_connection_turn": 0,
+        "capture_server_span_ms": 2759,
+        "endpoint_silence_ms": 660,
+        "stt_ms": 4454.4,
+        "pcm_prepare_ms": 0.3,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4454.1,
+        "stt_queue_ms": 0.8,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 5.56,
+        "embedding_inference_ms": 69.23,
+        "rag_vector_search_ms": 5.4,
+        "rag_ms": 98.88,
+        "llm_model_load_ms": 17.55,
+        "llm_prompt_eval_ms": 176.74,
+        "llm_ms": 3426.17,
+        "llm_first_token_ms": 259.41,
+        "llm_tokens_per_second": 7.57,
+        "tts_ms": 309.1,
+        "first_audio_ms": 8320.7,
+        "tts_first_chunk_ms": 309.3,
+        "audio_send_ms": 11.56,
+        "turn_ms": 8332.7,
+        "end_to_end_ms": 8320.7,
+        "llm_ttft_ms": 259.41
+      }
+    },
+    {
+      "index": 8,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-slots",
+      "mode": "handsfree",
+      "language": "en",
+      "group": "tools",
+      "passed": true,
+      "errors": [],
+      "transcript": "Check available dental appointments in the afternoon.",
+      "answer": "The available times are December 16 at 15:30 or December 16 at 16:30, Riyadh time.",
+      "sources": [],
+      "tools": [
+        {
+          "name": "get_available_appointments",
+          "code": "availability",
+          "slots": [
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            }
+          ]
+        }
+      ],
+      "first_browser_render_ms": 10205.1,
+      "first_browser_payload_ms": 9910.3,
+      "browser_render_startup_ms": 294.8,
+      "first_browser_schedule_ms": 9943.6,
+      "endpoint_observed_ms": 351.2,
+      "metrics": {
+        "capture_audio_ms": 3400,
+        "handsfree": 1,
+        "first_connection_turn": 1,
+        "capture_server_span_ms": 3000,
+        "endpoint_silence_ms": 660,
+        "stt_ms": 4284.6,
+        "pcm_prepare_ms": 0.4,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4284.2,
+        "stt_queue_ms": 0.4,
+        "llm_model_load_ms": 3.77,
+        "llm_prompt_eval_ms": 1082.42,
+        "llm_tool_ms": 8.47,
+        "llm_ms": 4859.06,
+        "llm_tokens_per_second": 8.1,
+        "tts_ms": 362.6,
+        "first_audio_ms": 9539.1,
+        "tts_first_chunk_ms": 362.8,
+        "audio_send_ms": 16.24,
+        "turn_ms": 9555.6,
+        "end_to_end_ms": 9539.1
+      }
+    },
+    {
+      "index": 9,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-slots",
+      "mode": "handsfree",
+      "language": "ar",
+      "group": "tools",
+      "passed": false,
+      "errors": [
+        "Missing successful availability lookup"
+      ],
+      "transcript": "وريد موعد الأسنان المتاحة في فترة بعد ظهر",
+      "answer": "لم أتمكن من التحقق من موعد متاح. يرجى ذكر القسم والوقت المفضل.",
+      "sources": [],
+      "tools": [],
+      "first_browser_render_ms": 13067.1,
+      "first_browser_payload_ms": 13028.5,
+      "browser_render_startup_ms": 38.6,
+      "first_browser_schedule_ms": 13050.2,
+      "endpoint_observed_ms": 591.3,
+      "metrics": {
+        "capture_audio_ms": 3920,
+        "handsfree": 1,
+        "first_connection_turn": 0,
+        "capture_server_span_ms": 3519,
+        "endpoint_silence_ms": 660,
+        "stt_ms": 4741.8,
+        "pcm_prepare_ms": 0.6,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4741.3,
+        "stt_queue_ms": 0.4,
+        "llm_model_load_ms": 5.37,
+        "llm_prompt_eval_ms": 1795.22,
+        "llm_ms": 7445.39,
+        "llm_first_token_ms": 1817.56,
+        "llm_tokens_per_second": 7.64,
+        "tts_ms": 345,
+        "first_audio_ms": 12428.2,
+        "tts_first_chunk_ms": 201.7,
+        "audio_send_ms": 13.81,
+        "turn_ms": 12585.7,
+        "end_to_end_ms": 12428.2,
+        "llm_ttft_ms": 1817.56
+      }
+    },
+    {
+      "index": 10,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-rag",
+      "mode": "ptt",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 7311.2,
+      "first_browser_payload_ms": 7051,
+      "browser_render_startup_ms": 260.2,
+      "first_browser_schedule_ms": 7080.6,
+      "endpoint_observed_ms": 24.7,
+      "metrics": {
+        "capture_audio_ms": 2440,
+        "handsfree": 0,
+        "first_connection_turn": 1,
+        "capture_server_span_ms": 2509.3,
+        "stt_ms": 4181.4,
+        "pcm_prepare_ms": 0.8,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4180.6,
+        "stt_queue_ms": 0.4,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 3.89,
+        "embedding_inference_ms": 60.86,
+        "rag_vector_search_ms": 3.02,
+        "rag_ms": 82.91,
+        "llm_model_load_ms": 4.54,
+        "llm_prompt_eval_ms": 132.18,
+        "llm_ms": 2329.96,
+        "llm_first_token_ms": 187.31,
+        "llm_tokens_per_second": 8.4,
+        "tts_ms": 408.1,
+        "first_audio_ms": 7032.3,
+        "tts_first_chunk_ms": 408.2,
+        "audio_send_ms": 14.69,
+        "turn_ms": 7047.3,
+        "end_to_end_ms": 7032.3,
+        "llm_ttft_ms": 187.31
+      }
+    },
+    {
+      "index": 11,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-rag",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبدو تكريفة استشارة الأسنان؟",
+      "answer": "تكاليف استشارة الأسنان تبلغ 150 ريال سعودي [1].",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 7813.3,
+      "first_browser_payload_ms": 7776.9,
+      "browser_render_startup_ms": 36.4,
+      "first_browser_schedule_ms": 7802.5,
+      "endpoint_observed_ms": 17.7,
+      "metrics": {
+        "capture_audio_ms": 2620,
+        "handsfree": 0,
+        "first_connection_turn": 0,
+        "capture_server_span_ms": 2615,
+        "stt_ms": 4352.3,
+        "pcm_prepare_ms": 0.3,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4352,
+        "stt_queue_ms": 0.4,
+        "rag_embedding_cache_hit": 0,
+        "embedding_model_load_ms": 3.11,
+        "embedding_inference_ms": 65.92,
+        "rag_vector_search_ms": 1.94,
+        "rag_ms": 88.42,
+        "llm_model_load_ms": 8.86,
+        "llm_prompt_eval_ms": 424.39,
+        "llm_ms": 3004.88,
+        "llm_first_token_ms": 479.61,
+        "llm_tokens_per_second": 8.32,
+        "tts_ms": 284.1,
+        "first_audio_ms": 7761.6,
+        "tts_first_chunk_ms": 284.2,
+        "audio_send_ms": 11.88,
+        "turn_ms": 7773.9,
+        "end_to_end_ms": 7761.6,
+        "llm_ttft_ms": 479.61
+      }
+    },
+    {
+      "index": 12,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-slots",
+      "mode": "ptt",
+      "language": "en",
+      "group": "tools",
+      "passed": true,
+      "errors": [],
+      "transcript": "Check available dental appointments in the afternoon.",
+      "answer": "The available times are December 16 at 15:30 or December 16 at 16:30, Riyadh time.",
+      "sources": [],
+      "tools": [
+        {
+          "name": "get_available_appointments",
+          "code": "availability",
+          "slots": [
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            }
+          ]
+        }
+      ],
+      "first_browser_render_ms": 10361.6,
+      "first_browser_payload_ms": 10082.6,
+      "browser_render_startup_ms": 279,
+      "first_browser_schedule_ms": 10120.3,
+      "endpoint_observed_ms": 24.6,
+      "metrics": {
+        "capture_audio_ms": 3080,
+        "handsfree": 0,
+        "first_connection_turn": 1,
+        "capture_server_span_ms": 3148.5,
+        "stt_ms": 4288,
+        "pcm_prepare_ms": 0.3,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4287.7,
+        "stt_queue_ms": 0.4,
+        "llm_model_load_ms": 4.11,
+        "llm_prompt_eval_ms": 1108.55,
+        "llm_tool_ms": 8.35,
+        "llm_ms": 5369.81,
+        "llm_tokens_per_second": 7.15,
+        "tts_ms": 368.9,
+        "first_audio_ms": 10059.2,
+        "tts_first_chunk_ms": 369,
+        "audio_send_ms": 18.54,
+        "turn_ms": 10078.2,
+        "end_to_end_ms": 10059.2
+      }
+    },
+    {
+      "index": 13,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-slots",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "tools",
+      "passed": false,
+      "errors": [
+        "Missing successful availability lookup"
+      ],
+      "transcript": "وريد موائد الأسنان المتاحة في فترة بعد باهر",
+      "answer": "لم أتمكن من التحقق من موعد متاح. يرجى ذكر القسم والوقت المفضل.",
+      "sources": [],
+      "tools": [],
+      "first_browser_render_ms": 10697.7,
+      "first_browser_payload_ms": 10667.9,
+      "browser_render_startup_ms": 29.8,
+      "first_browser_schedule_ms": 10693.2,
+      "endpoint_observed_ms": 15,
+      "metrics": {
+        "capture_audio_ms": 3400,
+        "handsfree": 0,
+        "first_connection_turn": 0,
+        "capture_server_span_ms": 3383.5,
+        "stt_ms": 4433.5,
+        "pcm_prepare_ms": 0.4,
+        "stt_model_load_ms": 0,
+        "stt_decode_ms": 4433.1,
+        "stt_queue_ms": 0.8,
+        "llm_model_load_ms": 5.3,
+        "llm_prompt_eval_ms": 1801.35,
+        "llm_ms": 6005.77,
+        "llm_first_token_ms": 1821.93,
+        "llm_tokens_per_second": 7.65,
+        "tts_ms": 333,
+        "first_audio_ms": 10655.8,
+        "tts_first_chunk_ms": 182.2,
+        "audio_send_ms": 16.51,
+        "turn_ms": 10823.7,
+        "end_to_end_ms": 10655.8,
+        "llm_ttft_ms": 1821.93
+      }
+    }
+  ],
+  "fixture_sha256": "c818d5b0a4258eeaca2c688500526f4c875f7e985699122177b162672c21ea85"
+}

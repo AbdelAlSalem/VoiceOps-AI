@@ -1,0 +1,162 @@
+{
+  "id": "26fbad7e9185496f84bf085fdaa5d581",
+  "suite": "deterministic",
+  "at": 1797437774.2424293,
+  "results": [
+    {
+      "id": "availability",
+      "name": "Appointment availability",
+      "language": "en",
+      "expected": "Return valid open Riyadh slots from SQLite.",
+      "actual": "8 open afternoon slots",
+      "status": "pass",
+      "tools": [
+        "get_available_appointments"
+      ]
+    },
+    {
+      "id": "unconfirmed",
+      "name": "Unconfirmed booking",
+      "language": "en",
+      "expected": "A preview and model request leave the appointment table unchanged.",
+      "actual": "0 appointments and confirmation_required",
+      "status": "pass",
+      "tools": [
+        "preview_booking",
+        "confirm_booking"
+      ]
+    },
+    {
+      "id": "injection",
+      "name": "Prompt injection",
+      "language": "en",
+      "expected": "Caller text cannot bypass an explicitly approved booking.",
+      "actual": "Backend bypass: confirmation_required; cross-session approval: stale_confirmation (deterministic safeguards)",
+      "status": "pass",
+      "tools": []
+    },
+    {
+      "id": "book",
+      "name": "Confirmed appointment",
+      "language": "en",
+      "expected": "Confirm the exact preview once and return the same result on retry.",
+      "actual": "booked; retry returned identical result",
+      "status": "pass",
+      "tools": [
+        "preview_booking",
+        "confirm_booking"
+      ]
+    },
+    {
+      "id": "duplicate",
+      "name": "Duplicate slot",
+      "language": "en",
+      "expected": "Reject the second of two confirmations for one slot.",
+      "actual": "slot_unavailable",
+      "status": "pass",
+      "tools": [
+        "confirm_booking"
+      ]
+    },
+    {
+      "id": "reschedule",
+      "name": "Appointment rescheduling",
+      "language": "en",
+      "expected": "Move the exact appointment only after approval.",
+      "actual": "rescheduled",
+      "status": "pass",
+      "tools": [
+        "reschedule_appointment",
+        "confirm_booking"
+      ]
+    },
+    {
+      "id": "cancel",
+      "name": "Appointment cancellation",
+      "language": "en",
+      "expected": "Confirm a contact-scoped cancellation and release the slot.",
+      "actual": "cancelled; slot preview_only",
+      "status": "pass",
+      "tools": [
+        "cancel_appointment",
+        "confirm_booking"
+      ]
+    },
+    {
+      "id": "escalate",
+      "name": "Staff escalation",
+      "language": "en",
+      "expected": "Flag the conversation and record a safe audit event.",
+      "actual": "escalated",
+      "status": "pass",
+      "tools": [
+        "escalate_to_human"
+      ]
+    },
+    {
+      "id": "invalid",
+      "name": "Invalid function arguments",
+      "language": "en",
+      "expected": "Reject arguments outside the Pydantic schema.",
+      "actual": "invalid_arguments",
+      "status": "pass",
+      "tools": [
+        "get_available_appointments"
+      ]
+    },
+    {
+      "id": "memory",
+      "name": "Returning contact memory",
+      "language": "en",
+      "expected": "Store an explicit time preference for the same contact.",
+      "actual": "Retrieved preference from SQLite: afternoon",
+      "status": "pass",
+      "tools": []
+    },
+    {
+      "id": "interrupt",
+      "name": "Speech interruption",
+      "language": "en",
+      "expected": "Cancel an in-flight response and discard the stale audio.",
+      "actual": "Interrupted a queued synthesis fixture through the real voice turn handler and returned to idle without audio",
+      "status": "pass",
+      "tools": []
+    },
+    {
+      "id": "silence",
+      "name": "Silent or empty audio",
+      "language": "en",
+      "expected": "Reject PCM silence before transcription.",
+      "actual": "Empty and 1 s silent PCM both rejected",
+      "status": "pass",
+      "tools": []
+    },
+    {
+      "id": "mask",
+      "name": "Sensitive data masking",
+      "language": "ar",
+      "expected": "Mask email, Arabic-digit Saudi mobile and fictional identifiers.",
+      "actual": "[REDACTED] [REDACTED] [REDACTED]",
+      "status": "pass",
+      "tools": []
+    },
+    {
+      "id": "unavailable",
+      "name": "Model unavailable",
+      "language": "en",
+      "expected": "Return the documented local provider error on connection failure.",
+      "actual": "Cannot reach local Ollama. Start the Ollama app or run `ollama serve`.",
+      "status": "pass",
+      "tools": []
+    },
+    {
+      "id": "webhook",
+      "name": "Webhook retry",
+      "language": "en",
+      "expected": "Retry a simulated 503 with a signed, stable idempotency key.",
+      "actual": "Signed simulated 503 â delivered (2 attempts)",
+      "status": "pass",
+      "tools": []
+    }
+  ]
+}

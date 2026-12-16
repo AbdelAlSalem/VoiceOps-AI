@@ -1,0 +1,181 @@
+{
+  "model": "smart-turn-v3.2-cpu.onnx",
+  "synthetic_cut_probe": true,
+  "samples": [
+    {
+      "id": "en-fee",
+      "complete": false,
+      "probability": 0.4607,
+      "predicts_complete": false,
+      "ms": 133.46
+    },
+    {
+      "id": "en-fee",
+      "complete": true,
+      "probability": 0.9893,
+      "predicts_complete": true,
+      "ms": 122.42
+    },
+    {
+      "id": "en-availability",
+      "complete": false,
+      "probability": 0.5393,
+      "predicts_complete": true,
+      "ms": 113.85
+    },
+    {
+      "id": "en-availability",
+      "complete": true,
+      "probability": 0.9823,
+      "predicts_complete": true,
+      "ms": 117.64
+    },
+    {
+      "id": "en-time",
+      "complete": false,
+      "probability": 0.8972,
+      "predicts_complete": true,
+      "ms": 123.23
+    },
+    {
+      "id": "en-time",
+      "complete": true,
+      "probability": 0.9897,
+      "predicts_complete": true,
+      "ms": 114.61
+    },
+    {
+      "id": "ar-fee",
+      "complete": false,
+      "probability": 0.8732,
+      "predicts_complete": true,
+      "ms": 114.11
+    },
+    {
+      "id": "ar-fee",
+      "complete": true,
+      "probability": 0.9076,
+      "predicts_complete": true,
+      "ms": 114.74
+    },
+    {
+      "id": "ar-availability",
+      "complete": false,
+      "probability": 0.8688,
+      "predicts_complete": true,
+      "ms": 114.94
+    },
+    {
+      "id": "ar-availability",
+      "complete": true,
+      "probability": 0.9801,
+      "predicts_complete": true,
+      "ms": 115.21
+    },
+    {
+      "id": "jo-book",
+      "complete": false,
+      "probability": 0.8498,
+      "predicts_complete": true,
+      "ms": 116.05
+    },
+    {
+      "id": "jo-book",
+      "complete": true,
+      "probability": 0.9228,
+      "predicts_complete": true,
+      "ms": 115.08
+    },
+    {
+      "id": "jo-fee",
+      "complete": false,
+      "probability": 0.9605,
+      "predicts_complete": true,
+      "ms": 111.32
+    },
+    {
+      "id": "jo-fee",
+      "complete": true,
+      "probability": 0.1028,
+      "predicts_complete": false,
+      "ms": 117.27
+    },
+    {
+      "id": "sa-move",
+      "complete": false,
+      "probability": 0.0151,
+      "predicts_complete": false,
+      "ms": 111.32
+    },
+    {
+      "id": "sa-move",
+      "complete": true,
+      "probability": 0.4902,
+      "predicts_complete": false,
+      "ms": 117.41
+    },
+    {
+      "id": "sa-time",
+      "complete": false,
+      "probability": 0.9108,
+      "predicts_complete": true,
+      "ms": 114.23
+    },
+    {
+      "id": "sa-time",
+      "complete": true,
+      "probability": 0.8817,
+      "predicts_complete": true,
+      "ms": 114.22
+    },
+    {
+      "id": "eg-fee",
+      "complete": false,
+      "probability": 0.8688,
+      "predicts_complete": true,
+      "ms": 117.5
+    },
+    {
+      "id": "eg-fee",
+      "complete": true,
+      "probability": 0.027,
+      "predicts_complete": false,
+      "ms": 118.68
+    },
+    {
+      "id": "eg-time",
+      "complete": false,
+      "probability": 0.9228,
+      "predicts_complete": true,
+      "ms": 112.63
+    },
+    {
+      "id": "eg-time",
+      "complete": true,
+      "probability": 0.9357,
+      "predicts_complete": true,
+      "ms": 117.03
+    },
+    {
+      "id": "mixed-book",
+      "complete": false,
+      "probability": 0.9486,
+      "predicts_complete": true,
+      "ms": 121.64
+    },
+    {
+      "id": "mixed-book",
+      "complete": true,
+      "probability": 0.7924,
+      "predicts_complete": true,
+      "ms": 121.07
+    }
+  ],
+  "latency_ms": {
+    "n": 23,
+    "p50": 115.21,
+    "p95": 122.34
+  },
+  "completed_detected": 9,
+  "premature_ends": 10
+}

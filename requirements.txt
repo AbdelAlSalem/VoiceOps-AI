@@ -1,0 +1,12 @@
+fastapi==0.168.0
+uvicorn[standard]==0.57.0
+httpx==0.29.0
+pydantic-settings==2.16.4
+python-multipart==0.0.34
+faster-whisper==1.2.1
+ctranslate2==4.9.3
+piper-tts==1.9.1
+chromadb==1.5.9
+pypdf==6.21.4
+mcp==1.30.0
+psutil==7.2.2

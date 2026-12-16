@@ -1,0 +1,472 @@
+{
+  "model": "small",
+  "beam": 1,
+  "threads": 4,
+  "compute_type": "int8",
+  "device": "cpu",
+  "fixtures_sha256": "65317364d03fe5f422f1290e5591d88bf802e72dcd34d10c6613ae94c6b49d81",
+  "summary": {
+    "n": 12,
+    "errors": 0,
+    "wer": 0.39759036144578314,
+    "cer": 0.16971279373368145,
+    "entity_recall": 0.4473684210526316,
+    "latency_ms": {
+      "n": 12,
+      "p50": 5183.03,
+      "p95": 6380.07
+    },
+    "rtf": {
+      "n": 12,
+      "p50": 1.88,
+      "p95": 2.15
+    },
+    "cpu_ms": {
+      "n": 12,
+      "p50": 17804.68,
+      "p95": 18960.15
+    }
+  },
+  "samples": [
+    {
+      "id": "en-fee",
+      "dialect": "en",
+      "language": "en",
+      "warmup": true,
+      "seconds": 2.40325,
+      "transcript": "How much is a dental consultation?",
+      "detected": "en",
+      "ms": 7131.73,
+      "rtf": 2.968,
+      "cpu_ms": 21921.88,
+      "load_ms": 2062.7,
+      "rss_mib": 427,
+      "word_errors": 0,
+      "words": 6,
+      "character_errors": 0,
+      "characters": 28,
+      "entities_found": 2,
+      "entities": 2
+    },
+    {
+      "id": "en-fee",
+      "dialect": "en",
+      "language": "en",
+      "warmup": false,
+      "seconds": 2.40325,
+      "transcript": "How much is a dental consultation?",
+      "detected": "en",
+      "ms": 4517.91,
+      "rtf": 1.88,
+      "cpu_ms": 17156.25,
+      "load_ms": 0.0,
+      "rss_mib": 427,
+      "word_errors": 0,
+      "words": 6,
+      "character_errors": 0,
+      "characters": 28,
+      "entities_found": 2,
+      "entities": 2
+    },
+    {
+      "id": "en-availability",
+      "dialect": "en",
+      "language": "en",
+      "warmup": false,
+      "seconds": 3.2159375,
+      "transcript": "What dental appointments are available tomorrow afternoon?",
+      "detected": "en",
+      "ms": 4430.04,
+      "rtf": 1.378,
+      "cpu_ms": 16718.75,
+      "load_ms": 0.0,
+      "rss_mib": 427,
+      "word_errors": 0,
+      "words": 7,
+      "character_errors": 0,
+      "characters": 51,
+      "entities_found": 3,
+      "entities": 3
+    },
+    {
+      "id": "en-time",
+      "dialect": "en",
+      "language": "en",
+      "warmup": false,
+      "seconds": 2.519375,
+      "transcript": "Alex can come on Monday at 4.30.",
+      "detected": "en",
+      "ms": 4727.06,
+      "rtf": 1.876,
+      "cpu_ms": 17359.38,
+      "load_ms": 0.0,
+      "rss_mib": 424,
+      "word_errors": 2,
+      "words": 8,
+      "character_errors": 10,
+      "characters": 31,
+      "entities_found": 3,
+      "entities": 3
+    },
+    {
+      "id": "ar-fee",
+      "dialect": "ar-MSA",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 2.4496875,
+      "transcript": "كم تبدو وتكليفة استشارة الأسنان؟",
+      "detected": "ar",
+      "ms": 5526.4,
+      "rtf": 2.256,
+      "cpu_ms": 17921.88,
+      "load_ms": 0.0,
+      "rss_mib": 426,
+      "word_errors": 2,
+      "words": 5,
+      "character_errors": 4,
+      "characters": 25,
+      "entities_found": 2,
+      "entities": 3
+    },
+    {
+      "id": "ar-availability",
+      "dialect": "ar-MSA",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 4.0286875,
+      "transcript": "هل توجد موعد متاحة مع طبيب الأسنان ردا بعد ظهر؟",
+      "detected": "ar",
+      "ms": 4595.85,
+      "rtf": 1.141,
+      "cpu_ms": 17718.75,
+      "load_ms": 0.0,
+      "rss_mib": 424,
+      "word_errors": 3,
+      "words": 10,
+      "character_errors": 5,
+      "characters": 41,
+      "entities_found": 1,
+      "entities": 3
+    },
+    {
+      "id": "jo-book",
+      "dialect": "ar-JO",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 3.66875,
+      "transcript": "بدي أحجاز موعد إن ده طبيب الأسنان بكرم بعد العصري",
+      "detected": "ar",
+      "ms": 4543.15,
+      "rtf": 1.238,
+      "cpu_ms": 17640.62,
+      "load_ms": 0.0,
+      "rss_mib": 426,
+      "word_errors": 5,
+      "words": 9,
+      "character_errors": 5,
+      "characters": 37,
+      "entities_found": 1,
+      "entities": 4
+    },
+    {
+      "id": "jo-fee",
+      "dialect": "ar-JO",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 2.786375,
+      "transcript": "قديش السعر كشف الأسناني عندكم",
+      "detected": "ar",
+      "ms": 5766.24,
+      "rtf": 2.069,
+      "cpu_ms": 17890.62,
+      "load_ms": 0.0,
+      "rss_mib": 424,
+      "word_errors": 2,
+      "words": 5,
+      "character_errors": 3,
+      "characters": 22,
+      "entities_found": 1,
+      "entities": 3
+    },
+    {
+      "id": "sa-move",
+      "dialect": "ar-SA",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 3.390125,
+      "transcript": "أبغاء غير موعد من الأحد إلى الإثين",
+      "detected": "ar",
+      "ms": 6753.37,
+      "rtf": 1.992,
+      "cpu_ms": 19140.62,
+      "load_ms": 0.0,
+      "rss_mib": 427,
+      "word_errors": 4,
+      "words": 7,
+      "character_errors": 4,
+      "characters": 30,
+      "entities_found": 1,
+      "entities": 3
+    },
+    {
+      "id": "sa-time",
+      "dialect": "ar-SA",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 2.995375,
+      "transcript": "هل في موعد جلبيتي بكرت الساعة خبزة",
+      "detected": "ar",
+      "ms": 6074.64,
+      "rtf": 2.028,
+      "cpu_ms": 17453.12,
+      "load_ms": 0.0,
+      "rss_mib": 424,
+      "word_errors": 3,
+      "words": 7,
+      "character_errors": 6,
+      "characters": 27,
+      "entities_found": 0,
+      "entities": 3
+    },
+    {
+      "id": "eg-fee",
+      "dialect": "ar-EG",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 2.6470625,
+      "transcript": "ممكن أعرف كشف الأسناني بكم",
+      "detected": "ar",
+      "ms": 5291.95,
+      "rtf": 1.999,
+      "cpu_ms": 17906.25,
+      "load_ms": 0.0,
+      "rss_mib": 424,
+      "word_errors": 2,
+      "words": 5,
+      "character_errors": 2,
+      "characters": 22,
+      "entities_found": 1,
+      "entities": 3
+    },
+    {
+      "id": "eg-time",
+      "dialect": "ar-EG",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 3.274,
+      "transcript": "عيز أحجزا كشفة يوم التئلات ساعة أربعة العص",
+      "detected": "ar",
+      "ms": 5074.11,
+      "rtf": 1.55,
+      "cpu_ms": 18812.5,
+      "load_ms": 0.0,
+      "rss_mib": 424,
+      "word_errors": 6,
+      "words": 8,
+      "character_errors": 7,
+      "characters": 36,
+      "entities_found": 1,
+      "entities": 4
+    },
+    {
+      "id": "mixed-book",
+      "dialect": "ar-en",
+      "language": "ar",
+      "warmup": false,
+      "seconds": 4.1741875,
+      "transcript": "بدي أهجز وكرن الساعة 4",
+      "detected": "ar",
+      "ms": 5514.47,
+      "rtf": 1.321,
+      "cpu_ms": 18140.62,
+      "load_ms": 0.0,
+      "rss_mib": 427,
+      "word_errors": 4,
+      "words": 6,
+      "character_errors": 19,
+      "characters": 33,
+      "entities_found": 1,
+      "entities": 4
+    }
+  ],
+  "languages": {
+    "ar": {
+      "n": 9,
+      "errors": 0,
+      "wer": 0.5,
+      "cer": 0.20146520146520147,
+      "entity_recall": 0.3,
+      "latency_ms": {
+        "n": 9,
+        "p50": 5514.47,
+        "p95": 6481.88
+      },
+      "rtf": {
+        "n": 9,
+        "p50": 1.99,
+        "p95": 2.18
+      },
+      "cpu_ms": {
+        "n": 9,
+        "p50": 17906.25,
+        "p95": 19009.37
+      }
+    },
+    "en": {
+      "n": 3,
+      "errors": 0,
+      "wer": 0.09523809523809523,
+      "cer": 0.09090909090909091,
+      "entity_recall": 1.0,
+      "latency_ms": {
+        "n": 3,
+        "p50": 4517.91,
+        "p95": 4706.15
+      },
+      "rtf": {
+        "n": 3,
+        "p50": 1.88,
+        "p95": 1.88
+      },
+      "cpu_ms": {
+        "n": 3,
+        "p50": 17156.25,
+        "p95": 17339.07
+      }
+    }
+  },
+  "dialects": {
+    "en": {
+      "n": 3,
+      "errors": 0,
+      "wer": 0.09523809523809523,
+      "cer": 0.09090909090909091,
+      "entity_recall": 1.0,
+      "latency_ms": {
+        "n": 3,
+        "p50": 4517.91,
+        "p95": 4706.15
+      },
+      "rtf": {
+        "n": 3,
+        "p50": 1.88,
+        "p95": 1.88
+      },
+      "cpu_ms": {
+        "n": 3,
+        "p50": 17156.25,
+        "p95": 17339.07
+      }
+    },
+    "ar-MSA": {
+      "n": 2,
+      "errors": 0,
+      "wer": 0.3333333333333333,
+      "cer": 0.13636363636363635,
+      "entity_recall": 0.5,
+      "latency_ms": {
+        "n": 2,
+        "p50": 5061.12,
+        "p95": 5479.87
+      },
+      "rtf": {
+        "n": 2,
+        "p50": 1.7,
+        "p95": 2.2
+      },
+      "cpu_ms": {
+        "n": 2,
+        "p50": 17820.32,
+        "p95": 17911.72
+      }
+    },
+    "ar-JO": {
+      "n": 2,
+      "errors": 0,
+      "wer": 0.5,
+      "cer": 0.13559322033898305,
+      "entity_recall": 0.2857142857142857,
+      "latency_ms": {
+        "n": 2,
+        "p50": 5154.69,
+        "p95": 5705.09
+      },
+      "rtf": {
+        "n": 2,
+        "p50": 1.65,
+        "p95": 2.03
+      },
+      "cpu_ms": {
+        "n": 2,
+        "p50": 17765.62,
+        "p95": 17878.12
+      }
+    },
+    "ar-SA": {
+      "n": 2,
+      "errors": 0,
+      "wer": 0.5,
+      "cer": 0.17543859649122806,
+      "entity_recall": 0.16666666666666666,
+      "latency_ms": {
+        "n": 2,
+        "p50": 6414.01,
+        "p95": 6719.43
+      },
+      "rtf": {
+        "n": 2,
+        "p50": 2.01,
+        "p95": 2.03
+      },
+      "cpu_ms": {
+        "n": 2,
+        "p50": 18296.87,
+        "p95": 19056.24
+      }
+    },
+    "ar-EG": {
+      "n": 2,
+      "errors": 0,
+      "wer": 0.6153846153846154,
+      "cer": 0.15517241379310345,
+      "entity_recall": 0.2857142857142857,
+      "latency_ms": {
+        "n": 2,
+        "p50": 5183.03,
+        "p95": 5281.06
+      },
+      "rtf": {
+        "n": 2,
+        "p50": 1.77,
+        "p95": 1.98
+      },
+      "cpu_ms": {
+        "n": 2,
+        "p50": 18359.38,
+        "p95": 18767.19
+      }
+    },
+    "ar-en": {
+      "n": 1,
+      "errors": 0,
+      "wer": 0.6666666666666666,
+      "cer": 0.5757575757575758,
+      "entity_recall": 0.25,
+      "latency_ms": {
+        "n": 1,
+        "p50": 5514.47,
+        "p95": 5514.47
+      },
+      "rtf": {
+        "n": 1,
+        "p50": 1.32,
+        "p95": 1.32
+      },
+      "cpu_ms": {
+        "n": 1,
+        "p50": 18140.62,
+        "p95": 18140.62
+      }
+    }
+  }
+}

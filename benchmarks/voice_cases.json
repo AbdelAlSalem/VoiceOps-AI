@@ -1,0 +1,14 @@
+[
+  {"id":"en-fee","dialect":"en","language":"en","text":"How much is a dental consultation?","intent":"knowledge","entities":[["dental"],["consultation"]],"source":"dental-fees.md"},
+  {"id":"en-availability","dialect":"en","language":"en","text":"What dental appointments are available tomorrow afternoon?","intent":"availability","entities":[["dental"],["tomorrow"],["afternoon"]],"department":"dental","period":"afternoon"},
+  {"id":"en-time","dialect":"en","language":"en","text":"Alex can come on Monday at four thirty.","intent":"time","entities":[["alex","aleks"],["monday"],["four thirty","4 30","430"]]},
+  {"id":"ar-fee","dialect":"ar-MSA","language":"ar","text":"كَمْ تَبْلُغُ تَكْلِفَةُ اسْتِشَارَةِ الأَسْنَانِ؟","intent":"knowledge","entities":[["تكلفة","تكليفة"],["استشارة"],["الأسنان"]],"source":"dental-fees.md"},
+  {"id":"ar-availability","dialect":"ar-MSA","language":"ar","text":"هل توجد مواعيد متاحة مع طبيب الأسنان غداً بعد الظهر؟","intent":"availability","entities":[["الأسنان"],["غدا"],["بعد الظهر"]],"department":"dental","period":"afternoon"},
+  {"id":"jo-book","dialect":"ar-JO","language":"ar","text":"بدي أحجز موعد عند طبيب الأسنان بكرا بعد العصر.","intent":"preview_booking","entities":[["أحجز"],["الأسنان"],["بكرا","بكرة"],["بعد العصر"]],"department":"dental","period":"afternoon","requires_approval":true},
+  {"id":"jo-fee","dialect":"ar-JO","language":"ar","text":"قديش سعر كشف الأسنان عندكم؟","intent":"knowledge","entities":[["سعر"],["كشف"],["الأسنان"]],"source":"dental-fees.md"},
+  {"id":"sa-move","dialect":"ar-SA","language":"ar","text":"أبغى أغير موعدي من الأحد إلى الاثنين.","intent":"preview_reschedule","entities":[["أغير"],["الأحد"],["الاثنين","الإثنين"]],"requires_approval":true},
+  {"id":"sa-time","dialect":"ar-SA","language":"ar","text":"هل في موعد جلدية بكرة الساعة خمسة؟","intent":"availability","entities":[["جلدية","الجلدية"],["بكرة","بكرا"],["خمسة","خمس","5"]],"department":"dermatology"},
+  {"id":"eg-fee","dialect":"ar-EG","language":"ar","text":"ممكن أعرف كشف الأسنان بكام؟","intent":"knowledge","entities":[["كشف"],["الأسنان"],["بكام"]],"source":"dental-fees.md"},
+  {"id":"eg-time","dialect":"ar-EG","language":"ar","text":"عايز أحجز كشف يوم التلات الساعة أربعة العصر.","intent":"preview_booking","entities":[["أحجز"],["التلات","الثلاثاء"],["أربعة","اربعه","4"],["العصر"]],"requires_approval":true},
+  {"id":"mixed-book","dialect":"ar-en","language":"ar","text":"بدي أحجز appointment بكرا الساعة أربعة.","segments":[["ar","بدي أحجز"],["en","appointment"],["ar","بكرا الساعة أربعة."]],"intent":"preview_booking","entities":[["أحجز"],["appointment"],["بكرا","بكرة"],["أربعة","اربعه","4"]],"requires_approval":true}
+]

@@ -1,0 +1,693 @@
+{
+  "server": "http://127.0.0.1:8002",
+  "channel": "bundled",
+  "fixtures": "browser-fixtures.json",
+  "voices": {
+    "en": "en_US-joe-medium",
+    "ar": "ar_JO-clartts-medium"
+  },
+  "measurement": "First non-silent Web Audio analyser sample observed in the browser, timed from PTT submit or synthetic hands-free fixture end",
+  "turns": 12,
+  "errors": 3,
+  "summary": {
+    "first_browser_render_ms": {
+      "n": 9,
+      "p50": 27020.2,
+      "p95": 68695.3
+    },
+    "first_browser_payload_ms": {
+      "n": 9,
+      "p50": 26955.7,
+      "p95": 68263.8
+    },
+    "browser_render_startup_ms": {
+      "n": 9,
+      "p50": 272.5,
+      "p95": 455.6
+    },
+    "endpoint_observed_ms": {
+      "n": 9,
+      "p50": 24.4,
+      "p95": 511.5
+    }
+  },
+  "groups": {
+    "en/rag/ptt": {
+      "turns": 2,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 2,
+        "p50": 16261.8,
+        "p95": 22367.7
+      }
+    },
+    "ar/rag/ptt": {
+      "turns": 2,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 2,
+        "p50": 21084.7,
+        "p95": 27137.9
+      }
+    },
+    "en/tools/ptt": {
+      "turns": 2,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 2,
+        "p50": 68126.7,
+        "p95": 69882.4
+      }
+    },
+    "ar/tools/ptt": {
+      "turns": 2,
+      "errors": 2,
+      "first_browser_render_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    },
+    "en/rag/handsfree": {
+      "turns": 1,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 1,
+        "p50": 24747.9,
+        "p95": 24747.9
+      }
+    },
+    "ar/rag/handsfree": {
+      "turns": 1,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 1,
+        "p50": 27020.2,
+        "p95": 27020.2
+      }
+    },
+    "en/tools/handsfree": {
+      "turns": 1,
+      "errors": 0,
+      "first_browser_render_ms": {
+        "n": 1,
+        "p50": 66622.1,
+        "p95": 66622.1
+      }
+    },
+    "ar/tools/handsfree": {
+      "turns": 1,
+      "errors": 1,
+      "first_browser_render_ms": {
+        "n": 0,
+        "p50": null,
+        "p95": null
+      }
+    }
+  },
+  "results": [
+    {
+      "index": 0,
+      "session_turn": 1,
+      "phase": "primer",
+      "id": "en-rag",
+      "mode": "ptt",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR. It includes a history review and an oral examination. X-rays and treatments are priced separately. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 66259.6,
+      "first_browser_payload_ms": 65696.7,
+      "browser_render_startup_ms": 562.9,
+      "first_browser_schedule_ms": 65743.3,
+      "endpoint_observed_ms": 14.1,
+      "metrics": {
+        "stt_ms": 13293.6,
+        "tts_ms": 3219.3,
+        "first_audio_ms": 65672,
+        "rag_ms": 1040.3,
+        "llm_ms": 54675.9,
+        "llm_first_token_ms": 45777.87,
+        "llm_tokens_per_second": 4.16,
+        "turn_ms": 69045,
+        "end_to_end_ms": 65672,
+        "llm_ttft_ms": 45777.87
+      }
+    },
+    {
+      "index": 1,
+      "session_turn": 2,
+      "phase": "primer",
+      "id": "ar-rag",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبلغ تكريفة استشارة الأسنان؟",
+      "answer": "تبلغ تكلفة استشارة الأسنان الأولى في عيادة الأرز الافتراضية 150 ريالاً سعودياً. تشمل مراجعة التاريخ الصحي وفحص الفم. للأشعة والعلاجات رسوم منفصلة. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 54208.4,
+      "first_browser_payload_ms": 54141.6,
+      "browser_render_startup_ms": 66.8,
+      "first_browser_schedule_ms": 54198,
+      "endpoint_observed_ms": 13.6,
+      "metrics": {
+        "stt_ms": 4668,
+        "tts_ms": 5478.6,
+        "first_audio_ms": 54115.7,
+        "rag_ms": 89.58,
+        "llm_ms": 52403.93,
+        "llm_first_token_ms": 37833.27,
+        "llm_tokens_per_second": 4.12,
+        "turn_ms": 57198.1,
+        "end_to_end_ms": 54115.7,
+        "llm_ttft_ms": 37833.27
+      }
+    },
+    {
+      "index": 2,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-rag",
+      "mode": "ptt",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR. It includes a history review and an oral examination. X-rays and treatments are priced separately. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 9477.5,
+      "first_browser_payload_ms": 9205,
+      "browser_render_startup_ms": 272.5,
+      "first_browser_schedule_ms": 9241.9,
+      "endpoint_observed_ms": 24.4,
+      "metrics": {
+        "stt_ms": 4207.7,
+        "tts_ms": 2231,
+        "first_audio_ms": 9184.6,
+        "rag_ms": 75.81,
+        "llm_ms": 10270.03,
+        "llm_first_token_ms": 440.71,
+        "llm_tokens_per_second": 3.77,
+        "turn_ms": 14586.7,
+        "end_to_end_ms": 9184.6,
+        "llm_ttft_ms": 440.71
+      }
+    },
+    {
+      "index": 3,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-rag",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبدو تكريفة استشارة الأسنان؟",
+      "answer": "تبلغ تكلفة استشارة الأسنان الأولى في عيادة الأرز الافتراضية 150 ريالاً سعودياً. تشمل مراجعة التاريخ الصحي وفحص الفم. للأشعة والعلاجات رسوم منفصلة. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 14358.9,
+      "first_browser_payload_ms": 14310.6,
+      "browser_render_startup_ms": 48.3,
+      "first_browser_schedule_ms": 14354.6,
+      "endpoint_observed_ms": 12.1,
+      "metrics": {
+        "stt_ms": 5162.3,
+        "tts_ms": 1879.7,
+        "first_audio_ms": 14286,
+        "rag_ms": 79.35,
+        "llm_ms": 14654.81,
+        "llm_first_token_ms": 1524.49,
+        "llm_tokens_per_second": 4.57,
+        "turn_ms": 19928.8,
+        "end_to_end_ms": 14286,
+        "llm_ttft_ms": 1524.49
+      }
+    },
+    {
+      "index": 4,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-slots",
+      "mode": "ptt",
+      "language": "en",
+      "group": "tools",
+      "passed": true,
+      "errors": [],
+      "transcript": "Check available dental appointments in the afternoon.",
+      "answer": "Here are the available dental appointments in the afternoon:\n\n- December 16, 2026, at 3:30 PM  \n- December 16, 2026, at 4:30 PM  \n- December 17, 2026, at 3:30 PM  \n- December 17, 2026, at 4:30 PM  \n- December 20, 2026, at 3:30 PM  \n- December 20, 2026, at 4:30 PM  \n- December 21, 2026, at 3:30 PM  \n- December 21, 2026, at 4:30 PM  \n\nWould you like to book one of these?",
+      "sources": [],
+      "tools": [
+        {
+          "name": "get_available_appointments",
+          "code": "availability",
+          "slots": [
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            }
+          ]
+        }
+      ],
+      "first_browser_render_ms": 66175.8,
+      "first_browser_payload_ms": 65728,
+      "browser_render_startup_ms": 447.8,
+      "first_browser_schedule_ms": 65750.8,
+      "endpoint_observed_ms": 23.8,
+      "metrics": {
+        "stt_ms": 4507.2,
+        "llm_ms": 60994.87,
+        "llm_first_token_ms": 21198.44,
+        "llm_tokens_per_second": 4.64,
+        "tts_ms": 2262.5,
+        "first_audio_ms": 65716.3,
+        "turn_ms": 67911.4,
+        "end_to_end_ms": 65716.3,
+        "llm_ttft_ms": 21198.44
+      }
+    },
+    {
+      "index": 5,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-slots",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "tools",
+      "passed": false,
+      "errors": [
+        "Missing successful availability lookup"
+      ],
+      "transcript": "وريد موعد الأسنان متاحة في فترة بعد بهر",
+      "answer": "المواعيد المتاحة للأسنان في الفترة بعد الظهر هي:\n\n- 3:30 مساءً  \n- 4:30 مساءً  \n\nهل ترغب في حجز أحد هذه المواعيد؟",
+      "sources": [],
+      "tools": [],
+      "first_browser_render_ms": 19095.3,
+      "first_browser_payload_ms": 19067.7,
+      "browser_render_startup_ms": 27.6,
+      "first_browser_schedule_ms": 19089.4,
+      "endpoint_observed_ms": 13.8,
+      "metrics": {
+        "stt_ms": 4640.3,
+        "llm_ms": 14143.41,
+        "llm_first_token_ms": 5566.76,
+        "llm_tokens_per_second": 5.48,
+        "tts_ms": 641.1,
+        "first_audio_ms": 19055.3,
+        "turn_ms": 19478.9,
+        "end_to_end_ms": 19055.3,
+        "llm_ttft_ms": 5566.76
+      }
+    },
+    {
+      "index": 6,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-rag",
+      "mode": "handsfree",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR. It includes a history review and an oral examination. X-rays and treatments are priced separately. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 24747.9,
+      "first_browser_payload_ms": 24477.8,
+      "browser_render_startup_ms": 270.1,
+      "first_browser_schedule_ms": 24513.8,
+      "endpoint_observed_ms": 391.4,
+      "metrics": {
+        "stt_ms": 4312.9,
+        "tts_ms": 1511.3,
+        "first_audio_ms": 24066.2,
+        "rag_ms": 99.62,
+        "llm_ms": 23958.02,
+        "llm_first_token_ms": 15946.54,
+        "llm_tokens_per_second": 4.62,
+        "turn_ms": 28407.9,
+        "end_to_end_ms": 24066.2,
+        "llm_ttft_ms": 15946.54
+      }
+    },
+    {
+      "index": 7,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-rag",
+      "mode": "handsfree",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبدو تكريفة استشارة الأسنان؟",
+      "answer": "تبلغ تكلفة استشارة الأسنان الأولى في عيادة الأرز الافتراضية 150 ريالاً سعودياً. تشمل مراجعة التاريخ الصحي وفحص الفم. للأشعة والعلاجات رسوم منفصلة. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 27020.2,
+      "first_browser_payload_ms": 26955.7,
+      "browser_render_startup_ms": 64.5,
+      "first_browser_schedule_ms": 27003.7,
+      "endpoint_observed_ms": 591.6,
+      "metrics": {
+        "stt_ms": 4430.8,
+        "tts_ms": 1857.5,
+        "first_audio_ms": 26338.2,
+        "rag_ms": 76.43,
+        "llm_ms": 27539.64,
+        "llm_first_token_ms": 14258.9,
+        "llm_tokens_per_second": 4.52,
+        "turn_ms": 32078.6,
+        "end_to_end_ms": 26338.2,
+        "llm_ttft_ms": 14258.9
+      }
+    },
+    {
+      "index": 8,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-slots",
+      "mode": "handsfree",
+      "language": "en",
+      "group": "tools",
+      "passed": true,
+      "errors": [],
+      "transcript": "Check available dental appointments in the afternoon.",
+      "answer": "Here are the available dental appointments in the afternoon:\n\n- December 16, 2026, at 3:30 PM  \n- December 16, 2026, at 4:30 PM  \n- December 17, 2026, at 3:30 PM  \n- December 17, 2026, at 4:30 PM  \n- December 20, 2026, at 3:30 PM  \n- December 20, 2026, at 4:30 PM  \n- December 21, 2026, at 3:30 PM  \n- December 21, 2026, at 4:30 PM  \n\nWould you like to book one of these?",
+      "sources": [],
+      "tools": [
+        {
+          "name": "get_available_appointments",
+          "code": "availability",
+          "slots": [
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            }
+          ]
+        }
+      ],
+      "first_browser_render_ms": 66622.1,
+      "first_browser_payload_ms": 66161.3,
+      "browser_render_startup_ms": 460.8,
+      "first_browser_schedule_ms": 66183.4,
+      "endpoint_observed_ms": 360.8,
+      "metrics": {
+        "stt_ms": 5035.2,
+        "llm_ms": 60550.04,
+        "llm_first_token_ms": 21932.87,
+        "llm_tokens_per_second": 4.71,
+        "tts_ms": 2216,
+        "first_audio_ms": 65790.6,
+        "turn_ms": 67943.5,
+        "end_to_end_ms": 65790.6,
+        "llm_ttft_ms": 21932.87
+      }
+    },
+    {
+      "index": 9,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-slots",
+      "mode": "handsfree",
+      "language": "ar",
+      "group": "tools",
+      "passed": false,
+      "errors": [
+        "Missing successful availability lookup"
+      ],
+      "transcript": "وريد موائد الأسنان متاحة في فترة بعد باهر",
+      "answer": "المواعيد المتاحة للأسنان في فترة بعد الظهر هي:\n\n- 16 ديسمبر 2026، الساعة 3:30 مساءً  \n- 16 ديسمبر 2026، الساعة 4:30 مساءً  \n- 17 ديسمبر 2026، الساعة 3:30 مساءً  \n- 17 ديسمبر 2026، الساعة 4:30 مساءً  \n- 20 ديسمبر 2026، الساعة 3:30 مساءً  \n- 20 ديسمبر 2026، الساعة 4:30 مساءً  \n- 21 ديسمبر 2026، الساعة 3:30 مساءً  \n- 21 ديسمبر 2026، الساعة 4:30 مساءً  \n\nهل ترغب في حجز أحد هذه المواعيد؟",
+      "sources": [],
+      "tools": [],
+      "first_browser_render_ms": 26974.6,
+      "first_browser_payload_ms": 26941.4,
+      "browser_render_startup_ms": 33.2,
+      "first_browser_schedule_ms": 26972.5,
+      "endpoint_observed_ms": 581.2,
+      "metrics": {
+        "stt_ms": 4418.7,
+        "tts_ms": 6655.5,
+        "first_audio_ms": 26344.8,
+        "rag_ms": 102.57,
+        "llm_ms": 63723.37,
+        "llm_first_token_ms": 18222.76,
+        "llm_tokens_per_second": 4.15,
+        "turn_ms": 68599.8,
+        "end_to_end_ms": 26344.8,
+        "llm_ttft_ms": 18222.76
+      }
+    },
+    {
+      "index": 10,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-rag",
+      "mode": "ptt",
+      "language": "en",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "How much is a dental consultation?",
+      "answer": "A standard first dental consultation at Cedar Clinic costs 150 SAR. It includes a history review and an oral examination. X-rays and treatments are priced separately. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 23046.1,
+      "first_browser_payload_ms": 22759.6,
+      "browser_render_startup_ms": 286.5,
+      "first_browser_schedule_ms": 22810.2,
+      "endpoint_observed_ms": 23.8,
+      "metrics": {
+        "stt_ms": 4192.9,
+        "tts_ms": 1383.9,
+        "first_audio_ms": 22739.8,
+        "rag_ms": 80.83,
+        "llm_ms": 22748.29,
+        "llm_first_token_ms": 14992.47,
+        "llm_tokens_per_second": 4.77,
+        "turn_ms": 27056.7,
+        "end_to_end_ms": 22739.8,
+        "llm_ttft_ms": 14992.47
+      }
+    },
+    {
+      "index": 11,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-rag",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "rag",
+      "passed": true,
+      "errors": [],
+      "transcript": "كم تبلغ تكريفة استشارة الأسنان؟",
+      "answer": "تبلغ تكلفة استشارة الأسنان الأولى في عيادة الأرز الافتراضية 150 ريالاً سعودياً. تشمل مراجعة التاريخ الصحي وفحص الفم. للأشعة والعلاجات رسوم منفصلة. [1]",
+      "sources": [
+        "dental-fees.md"
+      ],
+      "tools": [],
+      "first_browser_render_ms": 27810.5,
+      "first_browser_payload_ms": 27742.2,
+      "browser_render_startup_ms": 68.3,
+      "first_browser_schedule_ms": 27789,
+      "endpoint_observed_ms": 12.8,
+      "metrics": {
+        "stt_ms": 4304.3,
+        "tts_ms": 2545.8,
+        "first_audio_ms": 27666.9,
+        "rag_ms": 94.12,
+        "llm_ms": 29340.99,
+        "llm_first_token_ms": 14920.02,
+        "llm_tokens_per_second": 4.17,
+        "turn_ms": 33826.4,
+        "end_to_end_ms": 27666.9,
+        "llm_ttft_ms": 14920.02
+      }
+    },
+    {
+      "index": 12,
+      "session_turn": 1,
+      "phase": "measured",
+      "id": "en-slots",
+      "mode": "ptt",
+      "language": "en",
+      "group": "tools",
+      "passed": true,
+      "errors": [],
+      "transcript": "Check available dental appointments in the afternoon.",
+      "answer": "Here are the available dental appointments in the afternoon:\n\n- Thursday, December 16, 2026, at 3:30 PM  \n- Thursday, December 16, 2026, at 4:30 PM  \n- Friday, December 17, 2026, at 3:30 PM  \n- Friday, December 17, 2026, at 4:30 PM  \n- Tuesday, December 20, 2026, at 3:30 PM  \n- Tuesday, December 20, 2026, at 4:30 PM  \n- Wednesday, December 21, 2026, at 3:30 PM  \n- Wednesday, December 21, 2026, at 4:30 PM  \n\nLet me know if you'd like to book one of these or need help with something else.",
+      "sources": [],
+      "tools": [
+        {
+          "name": "get_available_appointments",
+          "code": "availability",
+          "slots": [
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            },
+            {
+              "department": "dental",
+              "period": "afternoon"
+            }
+          ]
+        }
+      ],
+      "first_browser_render_ms": 70077.5,
+      "first_browser_payload_ms": 69665.4,
+      "browser_render_startup_ms": 412.1,
+      "first_browser_schedule_ms": 69688.2,
+      "endpoint_observed_ms": 26.1,
+      "metrics": {
+        "stt_ms": 4384.7,
+        "llm_ms": 65010.47,
+        "llm_first_token_ms": 22170.63,
+        "llm_tokens_per_second": 4.82,
+        "tts_ms": 2630.6,
+        "first_audio_ms": 69653.5,
+        "turn_ms": 72187.3,
+        "end_to_end_ms": 69653.5,
+        "llm_ttft_ms": 22170.63
+      }
+    },
+    {
+      "index": 13,
+      "session_turn": 2,
+      "phase": "measured",
+      "id": "ar-slots",
+      "mode": "ptt",
+      "language": "ar",
+      "group": "tools",
+      "passed": false,
+      "errors": [
+        "Missing successful availability lookup"
+      ],
+      "transcript": "وريد موعد الأسنان المتاحة في فترة بعد بهر",
+      "answer": "Here are the available dental appointments in the afternoon:\n\n- Thursday, December 16, 2026, at 3:30 PM  \n- Thursday, December 16, 2026, at 4:30 PM  \n- Friday, December 17, 2026, at 3:30 PM  \n- Friday, December 17, 2026, at 4:30 PM  \n- Tuesday, December 20, 2026, at 3:30 PM  \n- Tuesday, December 20, 2026, at 4:30 PM  \n- Wednesday, December 21, 2026, at 3:30 PM  \n- Wednesday, December 21, 2026, at 4:30 PM  \n\nLet me know if you'd like to book one of these or need help with something else.",
+      "sources": [],
+      "tools": [],
+      "first_browser_render_ms": 50577.3,
+      "first_browser_payload_ms": 50541.4,
+      "browser_render_startup_ms": 35.9,
+      "first_browser_schedule_ms": 50560.9,
+      "endpoint_observed_ms": 15.2,
+      "metrics": {
+        "stt_ms": 4497.8,
+        "llm_ms": 45806.58,
+        "llm_first_token_ms": 6406.99,
+        "llm_tokens_per_second": 5.23,
+        "tts_ms": 2675.5,
+        "first_audio_ms": 50530.4,
+        "turn_ms": 53138.2,
+        "end_to_end_ms": 50530.4,
+        "llm_ttft_ms": 6406.99
+      }
+    }
+  ],
+  "fixture_sha256": "c818d5b0a4258eeaca2c688500526f4c875f7e985699122177b162672c21ea85"
+}

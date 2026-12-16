@@ -1,0 +1,211 @@
+[
+  {
+    "profile": "cpu",
+    "version": "0.40.22",
+    "startup_ms": 4542.4,
+    "cold": {
+      "case": "en-fee",
+      "ttft_ms": 8492.7,
+      "total_ms": 9917.3,
+      "load_ms": 7382.0,
+      "prompt_ms": 1038.2,
+      "prompt_tokens": 61,
+      "tokens_per_sec": 9.8,
+      "passed": true
+    },
+    "cold_embedding_load_ms": 3326.6,
+    "warm": [
+      {
+        "case": "en-fee",
+        "ttft_ms": 197.6,
+        "total_ms": 1550.0,
+        "load_ms": 7.4,
+        "prompt_ms": 140.6,
+        "prompt_tokens": 61,
+        "tokens_per_sec": 10.3,
+        "passed": true
+      },
+      {
+        "case": "ar-fee",
+        "ttft_ms": 415.1,
+        "total_ms": 2317.1,
+        "load_ms": 5.3,
+        "prompt_ms": 375.9,
+        "prompt_tokens": 66,
+        "tokens_per_sec": 11.6,
+        "passed": true
+      },
+      {
+        "case": "en-tool",
+        "ttft_ms": 4929.3,
+        "total_ms": 4929.5,
+        "load_ms": 5.8,
+        "prompt_ms": 2751.7,
+        "prompt_tokens": 186,
+        "tokens_per_sec": 10.9,
+        "passed": true
+      },
+      {
+        "case": "ar-tool",
+        "ttft_ms": 2424.4,
+        "total_ms": 2424.6,
+        "load_ms": 4.7,
+        "prompt_ms": 362.5,
+        "prompt_tokens": 191,
+        "tokens_per_sec": 11.3,
+        "passed": true
+      }
+    ],
+    "passed": 4,
+    "warm_p50_ttft_ms": 1419.8,
+    "warm_p95_ttft_ms": 4553.6,
+    "warm_p50_total_ms": 2370.8,
+    "warm_p95_total_ms": 4553.8,
+    "process_gpu_snapshot": {
+      "vram_used_mib": 8,
+      "gpu_utilization_pct": 0
+    },
+    "residency": [
+      {
+        "name": "qwen3:4b-instruct",
+        "size": 3186108660,
+        "size_vram": 0,
+        "context_length": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      {
+        "name": "bge-m3:latest",
+        "size": 1244166879,
+        "size_vram": 0,
+        "context_length": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "bert",
+          "families": [
+            "bert"
+          ],
+          "parameter_size": "566.70M",
+          "quantization_level": "F16"
+        }
+      }
+    ],
+    "runner_diagnostics": [
+      "time=2026-12-16T19:19:57.021+03:00 level=INFO source=types.go:50 msg=\"inference compute\" id=cpu library=cpu compute=\"\" name=cpu description=cpu libdirs=ollama driver=\"\" pci_id=\"\" type=\"\" total=\"15.7 GiB\" available=\"2.5 GiB\""
+    ]
+  },
+  {
+    "profile": "vulkan",
+    "version": "0.40.22",
+    "startup_ms": 4193.1,
+    "cold": {
+      "case": "en-fee",
+      "ttft_ms": 10481.8,
+      "total_ms": 11272.0,
+      "load_ms": 9526.3,
+      "prompt_ms": 950.2,
+      "prompt_tokens": 61,
+      "tokens_per_sec": 17.7,
+      "passed": true
+    },
+    "cold_embedding_load_ms": 2816.0,
+    "warm": [
+      {
+        "case": "en-fee",
+        "ttft_ms": 103.7,
+        "total_ms": 970.9,
+        "load_ms": 4.5,
+        "prompt_ms": 93.8,
+        "prompt_tokens": 61,
+        "tokens_per_sec": 16.1,
+        "passed": true
+      },
+      {
+        "case": "ar-fee",
+        "ttft_ms": 528.5,
+        "total_ms": 1610.9,
+        "load_ms": 6.7,
+        "prompt_ms": 513.8,
+        "prompt_tokens": 66,
+        "tokens_per_sec": 20.3,
+        "passed": true
+      },
+      {
+        "case": "en-tool",
+        "ttft_ms": 1644.7,
+        "total_ms": 2440.4,
+        "load_ms": 7.4,
+        "prompt_ms": 1619.1,
+        "prompt_tokens": 186,
+        "tokens_per_sec": 25.1,
+        "passed": false
+      },
+      {
+        "case": "ar-tool",
+        "ttft_ms": 203.4,
+        "total_ms": 1068.8,
+        "load_ms": 4.2,
+        "prompt_ms": 191.8,
+        "prompt_tokens": 191,
+        "tokens_per_sec": 23.1,
+        "passed": false
+      }
+    ],
+    "passed": 2,
+    "warm_p50_ttft_ms": 366.0,
+    "warm_p95_ttft_ms": 1477.3,
+    "warm_p50_total_ms": 1339.8,
+    "warm_p95_total_ms": 2316.0,
+    "process_gpu_snapshot": {
+      "vram_used_mib": 2340,
+      "gpu_utilization_pct": 32
+    },
+    "residency": [
+      {
+        "name": "qwen3:4b-instruct",
+        "size": 2937931692,
+        "size_vram": 2425303858,
+        "context_length": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      {
+        "name": "bge-m3:latest",
+        "size": 1244166879,
+        "size_vram": 0,
+        "context_length": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "bert",
+          "families": [
+            "bert"
+          ],
+          "parameter_size": "566.70M",
+          "quantization_level": "F16"
+        }
+      }
+    ],
+    "runner_diagnostics": [
+      "time=2026-12-16T19:20:26.052+03:00 level=INFO source=types.go:32 msg=\"inference compute\" id=0 filter_id=1 library=Vulkan compute=0.0 name=Vulkan1 description=\"NVIDIA GeForce RTX 3050 Ti Laptop GPU\" libdirs=ollama,vulkan driver=0.0 pci_id=\"\" type=discrete total=\"3.9 GiB\" available=\"3.3 GiB\"",
+      "load_tensors: offloaded 27/37 layers to GPU"
+    ]
+  }
+]
